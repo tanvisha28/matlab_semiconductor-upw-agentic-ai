@@ -1,0 +1,40 @@
+
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.autosave
+slprj/
+codegen/
+cache/
+*.mex*
+*.p
+*.mat~
+*.mlx~
+
+# Simulink generated files
+*.slxc
+*.mdl.r*
+*.slx.r*
+
+# MATLAB preferences and local settings
+.matlab/
+*.prj.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python environment (if used later)
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Local logs
+*.log
